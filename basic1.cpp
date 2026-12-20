@@ -93,3 +93,40 @@ return 0;
 return 0;
 }*/
 
+
+
+/*int main(){
+    int choice;
+
+    cout<<"ENTER THE CHOICE : \n 1. Addition \n 2. Sub \n 3.multiplication \n 4.div \n : ";
+    cin>>choice;
+
+    switch (choice)
+    {
+        case 1:
+            cout<<"you slected addition";
+            break;
+        
+        case 2:
+            cout<<"you selected substraction";
+            break;
+
+        case 3:
+            cout<<"you selected multiplication";
+            break;
+
+        case 4: 
+            cout<<"you selected division";
+            break;
+        
+        default:
+            cout<< "invalid choice";
+            break;
+
+
+
+    }
+return 0;
+}*/
+
+
