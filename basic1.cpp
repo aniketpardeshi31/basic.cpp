@@ -131,7 +131,7 @@ return 0;
 
 //practice question
 
-int main(){
+/*int main(){
     int a;
     cout<<"ENTER A NUMBER : ";
     cin>>a;
@@ -149,5 +149,44 @@ int main(){
     }
 return 0;
 
+}*/
+
+int main(){
+    int a,b;
+    cout<<"Enter the value of a : ";
+    cin>>a;
+    cout<<"Enter the value of b : ";
+    cin>>b;
+    
+    int choice;
+    cout<<"WHAT IS YOUR CHOICE : \n 1. Addition \n 2. Substraction \n 3. Multiplication \n 4. Division \n : ";
+    cin>>choice;
+
+    switch (choice)
+    {
+        case 1:
+            cout<<"THE SUM IS : "<<a+b;
+            break;
+        case 2:
+            cout<<"THE SUBSTRACTION IS : "<<a-b;
+            break;
+        case 3:
+            cout<<"THE MULTIPLICATION IS : "<<a*b;
+            break;
+
+        case 4:
+            if(b==0){
+                cout<<"DIVISION BY ZERO IS NOT POSSIBLE";
+            }
+            else{
+                cout<<"THE DIVISION IS : "<<a/b;
+            }
+            break;
+        default :
+            cout<<"ENTER A VALID INPUT";
+            break;
+
+    }
+return 0;
 }
 
