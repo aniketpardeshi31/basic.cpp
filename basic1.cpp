@@ -129,4 +129,25 @@ return 0;
 return 0;
 }*/
 
+//practice question
+
+int main(){
+    int a;
+    cout<<"ENTER A NUMBER : ";
+    cin>>a;
+
+    if(a>0){
+        cout<<"NUMBER IS POSITIVE";
+
+    }
+    else if(a==0){
+        cout<<"NUMBER IS ZERO";
+    }
+    else{
+        cout<<"NUMBER IS NEGATIVE";
+
+    }
+return 0;
+
+}
 
