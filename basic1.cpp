@@ -151,7 +151,11 @@ return 0;
 
 }*/
 
-int main(){
+
+
+//calculator using switch case
+
+/*int main(){
     int a,b;
     cout<<"Enter the value of a : ";
     cin>>a;
@@ -188,5 +192,50 @@ int main(){
 
     }
 return 0;
-}
+}*/
+
+
+//gym weekly remainder using switch case
+
+/*int main(){
+    float w,h;
+    cout<<"ENTER YOUR WEIGHT IN KG : ";
+    cin>>w;
+
+    cout<<"ENTER YOUR HEIGHT : ";
+    cin>>h;
+
+    int day;
+
+    cout<<"ENTER THE DAY NUMBER : ";
+    cin>>day;
+
+    switch (day){
+        case 1:
+            cout<<"Monday    - Chest, Shoulders, Triceps";
+            break;
+        case 2:
+            cout<<"Tuesday   - Back, Biceps";
+            break;
+        case 3:
+            cout<<"Wednesday - Legs, Abs";
+            break;
+        case 4: 
+            cout<<"Thursday  - Chest, Shoulders, Triceps";
+            break;
+        case 5:
+            cout<<"Friday    - Back, Biceps";   
+            break;
+        case 6:
+            cout<<"Saturday  - Legs, Abs";
+            break;  
+        case 7:
+            cout<<"Sunday    - Rest Day";
+            break;
+        default :
+        cout<<"ENTER THE VALID INPUT";
+        break;
+    }
+return 0;
+ }*/
 
