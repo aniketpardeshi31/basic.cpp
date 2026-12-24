@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-int main(){
+/*int main(){
     int a;
     int v;
     cout<<"Enter the value of v : ";
@@ -11,3 +11,14 @@ int main(){
     }
 
 return 0;
+}*/
+
+// while loop
+int main(){
+    int a = 1;
+    while(a<=10){
+        cout<<"hello world\n";
+        a++;
+    }
+return 0;
+} 
