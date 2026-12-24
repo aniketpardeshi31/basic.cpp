@@ -9,4 +9,5 @@ int main(){
     for(a=0;a<=v; a++){
         cout<<a<<endl;
     }
-}
+
+return 0;
