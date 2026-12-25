@@ -26,18 +26,15 @@ int main(){
     int a,v,j;
     cout<<"ENTER THE VALUE OF v : ";
     cin>>v;
-    for(a=0;a<=v;a++)
+    for(a=1;a<=v;a--)
     {   
-        if(a<j);{
-            cout<<" ";
+        if(a==v){
+            cout<<"n";
         }
-        for(j=0;j<=v;j++){
-            if(j<a){
-                cout<<" ";
-            }
-        cout<<"*";
-        }
-    cout<<"\n";
+        else
+        cout<<"b";
+        
     }
+cout<<"\n";
 return 0;
 }
