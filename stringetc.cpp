@@ -20,7 +20,7 @@ using namespace std;
 }*/
 
 //GETLINE() = TO ACCEPT WITH SPACE 
-int main(){
+/*int main(){
     string name;
     cout<<"ENTER THE FULL NAME : ";
     getline(cin,name );
@@ -28,4 +28,15 @@ int main(){
     cout<<name;
 
 return 0;
+}*/
+
+int main(){
+    string a;
+    string b;
+
+    cout<<"ENTER THE VALUE : ";
+    cin>>a;
+
+    cout<<a.length() << endl;
+    cout<<a[0];
 }
