@@ -30,7 +30,9 @@ using namespace std;
 return 0;
 }*/
 
-int main(){
+
+// basic operation
+/*int main(){
     string a;
     string b;
 
@@ -39,4 +41,17 @@ int main(){
 
     cout<<a.length() << endl;
     cout<<a[0];
+}*/
+
+//college name
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string college = "Your College Name";
+
+    cout << college;
+
+    return 0;
 }
