@@ -44,7 +44,7 @@ return 0;
 }*/
 
 //college name
-#include <iostream>
+/*#include <iostream>
 #include <string>
 using namespace std;
 
@@ -52,6 +52,19 @@ int main() {
     string college = "Your College Name";
 
     cout << college;
+
+    return 0;
+}*/
+//Create an array of 4 subject marks and update the second subject's
+#include <iostream>
+using namespace std;
+
+int main() {
+    int marks[4] = {70, 75, 80, 85};
+
+    marks[1] = 90;
+
+    cout << marks[1];
 
     return 0;
 }
