@@ -18,7 +18,7 @@ return 0;
  }*/
 
  //sum of two number without loop
- int main(){
+ /*int main(){
 
     int num[5];
 
@@ -34,6 +34,22 @@ return 0;
     int sum = num[1] + num[2] + num[3];
 
     cout<<"Sum : " << sum;
+
+return 0;
+}*/
+
+int v(){
+    int a,b;
+    cout<<"ENTER ANY NUMBER ";
+    cin>>a;
+    
+
+    int sum = a*a; 
+    cout<<sum;
+}
+
+int main(){
+    v();
 
 return 0;
 }
