@@ -56,7 +56,7 @@ int main() {
     return 0;
 }*/
 //Create an array of 4 subject marks and update the second subject's
-#include <iostream>
+/*#include <iostream>
 using namespace std;
 
 int main() {
@@ -67,4 +67,23 @@ int main() {
     cout << marks[1];
 
     return 0;
+}*/
+
+int main(){
+    string name = "Aniket ";
+    string lst = "Pardeshi ";
+
+    string full = name + " " + lst;
+
+    cout<<"Full name is : "<<full;
+
+    name[3] = 's';
+    cout<<name;
+
+    name.append(lst);
+    cout<<name;
+
+    cout<<name.find('e');
+
+return 0;
 }
