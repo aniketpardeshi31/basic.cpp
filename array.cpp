@@ -38,7 +38,7 @@ return 0;
 return 0;
 }*/
 
-int v(){
+/*int v(){
     int a,b;
     cout<<"ENTER ANY NUMBER ";
     cin>>a;
@@ -52,4 +52,50 @@ int main(){
     v();
 
 return 0;
+}*/
+
+
+
+
+#include <string>
+
+int calculateTotal(int a, int b, int c) {
+    return a + b + c;
 }
+
+float calculatePercentage(int total) {
+    return total / 3.0;
+}
+
+void checkResult(float percentage) {
+    if (percentage >= 40) {
+        cout << "Result: PASS";
+    }
+    else {
+        cout << "Result: FAIL";
+    }
+}
+
+int main() {
+    string name;
+    int m1, m2, m3;
+
+    cout << "Enter student name: ";
+    getline(cin, name);
+
+    cout << "Enter marks of 3 subjects: ";
+    cin >> m1 >> m2 >> m3;
+
+    int total = calculateTotal(m1, m2, m3);
+    float percentage = calculatePercentage(total);
+
+    cout << "\n----- STUDENT RESULT -----\n";
+    cout << "Name: " << name << endl;
+    cout << "Total: " << total << "/300" << endl;
+    cout << "Percentage: " << percentage << "%" << endl;
+
+    checkResult(percentage);
+
+    return 0;
+}
+
